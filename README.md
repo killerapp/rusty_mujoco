@@ -1,7 +1,7 @@
 <div align="center">
     <h1>Rusty MuJoCo Binding</h1>
     <p>Rust bindings for the <a href="https://mujoco.org">MuJoCo</a> physics simulator</p>
-    <p>MuJoCo Version: <a href="https://github.com/google-deepmind/mujoco/releases/tag/3.3.2">3.3.2</a></p>
+    <p>MuJoCo Version: <a href="https://github.com/google-deepmind/mujoco/releases/tag/3.3.7">3.3.7</a></p>
 </div>
 
 <br>
@@ -32,31 +32,31 @@
 
 ## Requirements
 
-- [MuJoCo 3.3.2](https://github.com/google-deepmind/mujoco/releases/tag/3.3.2) downloaded
+- [MuJoCo 3.3.7](https://github.com/google-deepmind/mujoco/releases/tag/3.3.7) downloaded
   and expanded **as it is** (don't move or rename the files within it)
-- `MUJOCO_DIR` environment variable set to the path of the MuJoCo directory (e.g. `$HOME/.mujoco/mujoco-3.3.2`)
+- `MUJOCO_DIR` environment variable set to the path of the MuJoCo directory (e.g. `$HOME/.mujoco/mujoco-3.3.7`)
 
 ### Note / Tips
 
 - For example on x86_64 Linux, run:
   ```sh
-  wget https://github.com/google-deepmind/mujoco/releases/download/3.3.2/mujoco-3.3.2-linux-x86_64.tar.gz
-  tar -xzf mujoco-3.3.2-linux-x86_64.tar.gz
+  wget https://github.com/google-deepmind/mujoco/releases/download/3.3.7/mujoco-3.3.7-linux-x86_64.tar.gz
+  tar -xzf mujoco-3.3.7-linux-x86_64.tar.gz
   ```
-  to download & expand MuJoCo 3.3.2.\
+  to download & expand MuJoCo 3.3.7.\
   On other platforms, do the same with the appropriate archive file for your system.
   
 - One way to setup is to install MuJoCo to _a default standard path_ like `/usr/local/lib/`
-  (or a folder in _PATH_ on Windows), then if needed create symlink to `mujoco-3.3.2/lib/libmujoco.so` there,
+  (or a folder in _PATH_ on Windows), then if needed create symlink to `mujoco-3.3.7/lib/libmujoco.so` there,
   and insert to your shell config file:
   ```sh
   # example on Linux with /usr/local/lib/
-  export MUJOCO_DIR="/usr/local/lib/mujoco-3.3.2"
+  export MUJOCO_DIR="/usr/local/lib/mujoco-3.3.7"
   ```
   Or if you'd like to avoid to install MuJoCo to such a system directory:
   ```sh
   # example on Linux with $HOME/.mujoco/
-  export MUJOCO_DIR="$HOME/.mujoco/mujoco-3.3.2"
+  export MUJOCO_DIR="$HOME/.mujoco/mujoco-3.3.7"
   export LD_LIBRARY_PATH="$MUJOCO_DIR/lib:$LD_LIBRARY_PATH"
   ```
   

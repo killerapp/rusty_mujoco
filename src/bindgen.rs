@@ -2,7 +2,7 @@
 
 #![allow(unused, non_camel_case_types, non_snake_case, non_upper_case_globals)]
 
-pub const mjVERSION_HEADER: u32 = 332;
+pub const mjVERSION_HEADER: u32 = 337;
 pub const mjMINVAL: f64 = 0.000000000000001;
 pub const mjPI: f64 = 3.141592653589793;
 pub const mjMAXVAL: f64 = 10000000000.0;
